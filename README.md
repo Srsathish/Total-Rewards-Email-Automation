@@ -1,6 +1,6 @@
 # Total Rewards Email Automation
 
-## 📌 Project Overview
+##  Project Overview
 Total Rewards Email Automation is an automated HR workflow designed to distribute **personalized Total Rewards statements** to employees.  
 The solution leverages **Power Automate** to integrate with HR data sources, generate PDF reward statements, and send customized emails securely and efficiently.
 
@@ -8,7 +8,7 @@ This automation eliminates manual effort, reduces errors, and improves complianc
 
 ---
 
-## 🧩 Business Problem
+##  Business Problem
 - Manual creation and distribution of Total Rewards emails
 - High risk of incorrect compensation communication
 - Time-consuming HR processes during reward cycles
@@ -16,7 +16,7 @@ This automation eliminates manual effort, reduces errors, and improves complianc
 
 ---
 
-## ⚙️ Solution Summary
+##  Solution Summary
 An end-to-end automated workflow was implemented using **Power Automate** to:
 - Fetch employee compensation data
 - Generate personalized Total Rewards PDFs
@@ -24,7 +24,7 @@ An end-to-end automated workflow was implemented using **Power Automate** to:
 - Support manager approvals and audit logging
 
 
-## 🔄 Workflow Automation Steps
+##  Workflow Automation Steps
 1. **Trigger**
    - Scheduled or manual trigger during reward cycles
 
@@ -56,16 +56,10 @@ An end-to-end automated workflow was implemented using **Power Automate** to:
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Power Automate  
 - SharePoint  
 - HR Systems (UKG)  
 - CSV / API Integrations  
 - Outlook
   
----
-
-## 🎯 Key Learnings
-- Power Automate can handle complex HR workflows
-- Dynamic PDF generation improves personalization
-- Automation enhances compliance and audit readiness
